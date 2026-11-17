@@ -1,0 +1,6 @@
+Final Validation Metrics
+========================
+Validation Loss : 0.307966
+Top-1 Accuracy  : 0.918630
+Top-3 Accuracy  : 0.982869
+Top-5 Accuracy  : 0.989293
